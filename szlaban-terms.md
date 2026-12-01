@@ -20,7 +20,7 @@ _Obowiązują od 1 grudnia 2026 r._
 
 **9. Odpowiedzialność.** Aplikacja jest bezpłatna. Staramy się, żeby działała i była aktualna, ale nie gwarantujemy ciągłej dostępności ani trafności każdej prognozy, bo z natury są to szacunki (pkt 3 i 4). Nie odpowiadamy za skutki decyzji podjętych wbrew zaporze, sygnalizacji, znakom lub przepisom ruchu drogowego. Te zasady nie ograniczają odpowiedzialności za szkody na osobie ani za szkody wyrządzone umyślnie lub przez rażące niedbalstwo, ani Twoich praw jako konsumenta, których nie można wyłączyć umową.
 
-**10. Reklamacje.** Uwagi i reklamacje wyślij na adres e-mail z pkt 1. Odpowiemy w ciągu 14 dni.
+**10. Problemy i reklamacje.** Jeśli aplikacja nie działa tak, jak opisują te warunki, albo masz inne uwagi, napisz na adres e-mail z pkt 1. Odpowiemy w ciągu 14 dni.
 
 **11. Zmiany.** Warunki i aplikacja mogą się zmieniać, na przykład z powodu zmian w prawie, w danych PKP PLK, ze względów bezpieczeństwa albo przy nowych funkcjach. O zmianie warunków poinformujemy w aplikacji przed jej wejściem w życie. Zmiana nie działa wstecz. Jeśli się nie zgadzasz, możesz przestać korzystać z aplikacji i ją odinstalować. Aktualna wersja jest zawsze w aplikacji, w Ustawieniach, i na stronie github.com/konrad0025/emptyone-privacy.
 
@@ -50,7 +50,7 @@ _In force from 1 December 2026._
 
 **9. Liability.** The app is free. We try to keep it working and up to date, but we don't guarantee continuous availability or the accuracy of every forecast, as they are estimates by nature (points 3 and 4). We are not liable for the consequences of decisions taken against the barrier, signals, signs or road traffic rules. These rules don't limit liability for personal injury or for damage caused intentionally or by gross negligence, nor your rights as a consumer that cannot be excluded by agreement.
 
-**10. Complaints.** Send comments and complaints to the e-mail address in point 1. We will reply within 14 days.
+**10. Problems and complaints.** If the app does not work as these terms describe, or you have other comments, write to the e-mail address in point 1. We will reply within 14 days.
 
 **11. Changes.** These terms and the app may change, for example because of changes in law, in PKP PLK data, for safety, or with new features. We will tell you in the app before a change to the terms takes effect. A change doesn't apply retroactively. If you don't agree, you can stop using the app and uninstall it. The current version is always in the app, in Settings, and at github.com/konrad0025/emptyone-privacy.
 
