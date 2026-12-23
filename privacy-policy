@@ -1,7 +1,7 @@
 Privacy Policy — Most Likely To
 ===============================
 
-Last updated: 12 November 2026
+Last updated: 23 December 2026
 
 Most Likely To ("the app") is a party game made by EmptyOne ("we", "us").
 This policy explains what information the app uses, why, how long it is kept
@@ -12,7 +12,7 @@ website mostlikelyto-a1cd0.web.app.
 the app sends your nickname, your profile picture (if you chose one), the
 questions you write and your votes to our game server, where they are visible
 to the players of that game and are deleted automatically within about 24
-hours.
+hours. If you report an AI question, that report is kept for 90 days.
 
 Contact: **mostlikelyto.mailbox@gmail.com**
 
@@ -59,6 +59,15 @@ used to train their models and may be kept by OpenAI for up to 30 days for
 abuse monitoring. Our own server logs only technical details (such as text
 length and error codes), never the topic or the questions.
 
+**Reporting an AI question (optional).** Before AI questions are added to a
+game, you can report one that is offensive, dangerous or wrong in another
+way. The report contains the text of the question, the reason you picked, the
+language, the date and, if you write them, your own details. It does not
+contain your nickname, picture, player ID or the game code. Only we can read
+reports, and we use them to make AI questions safer. Please don't write
+personal information in the details. If there is no internet, the report waits
+on your phone and is sent later.
+
 ### 2.4 Sharing your result card
 
 At the end of a game you can tap **Share** to create a picture of your
@@ -100,7 +109,9 @@ own.
 - **Camera / photos:** only to take or pick your profile picture.
 - **Save to photos** (gallery): only when you tap Save on a result card.
 - **Tracking (iOS):** the app does not track you across other apps or
-  websites and does not use any advertising identifier.
+  websites and does not use any advertising identifier. iOS may still show
+  its tracking question when the app starts; whatever you answer, we don't
+  track you and the app works the same.
 
 
 3. What we don't do
@@ -117,7 +128,7 @@ own.
 
 | Provider | What for | Data |
 |---|---|---|
-| Google Firebase (Google Cloud) | game server: real-time game, database, picture storage, server functions, App Check | profile copy, pictures, questions, votes |
+| Google Firebase (Google Cloud) | game server: real-time game, database, picture storage, server functions, App Check | profile copy, pictures, questions, votes, reports of AI questions |
 | OpenAI | AI questions (only if you use them) | topic and language |
 | Google Play / Apple App Store | downloads, purchases, updates, ratings | under their own privacy policies |
 
@@ -137,6 +148,8 @@ EU–US Data Privacy Framework.
   hours** after upload.
 - **On your phone:** your profile, settings, purchases and the last game's
   rounds stay on your phone until you change them or delete the app.
+- **Reports of AI questions:** deleted automatically after **90 days** (the
+  deletion itself can take about a day more).
 - **AI topics at OpenAI:** see 2.3.
 
 
@@ -144,10 +157,11 @@ EU–US Data Privacy Framework.
 --------------
 
 Under the GDPR you can ask for access to your data, correction, deletion,
-restriction, data portability, and you can object to processing. Because
-server data is deleted within about 24 hours and is not linked to your name,
-in most cases it will already be gone; write to us at
-mostlikelyto.mailbox@gmail.com and we will help. Deleting the app removes
+restriction, data portability, and you can object to processing. Because game
+data is deleted within about 24 hours and is not linked to your name, in most
+cases it will already be gone; write to us at mostlikelyto.mailbox@gmail.com
+and we will help. A report of an AI question does not say who sent it, so to
+have one deleted earlier, send us the text of the reported question. Deleting the app removes
 everything stored on your phone.
 
 You also have the right to lodge a complaint with a data protection
@@ -155,8 +169,8 @@ authority, in Poland the President of the Personal Data Protection Office
 (UODO, uodo.gov.pl), or the authority in your country.
 
 Legal basis: we process this data to provide the game you asked to use
-(Art. 6(1)(b) GDPR) and, for protecting the service from abuse, our
-legitimate interest (Art. 6(1)(f) GDPR).
+(Art. 6(1)(b) GDPR) and, for protecting the service from abuse and handling
+reports of AI questions, our legitimate interest (Art. 6(1)(f) GDPR).
 
 
 7. Children
